@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel - Moon Café</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+<h1>☕ Admin Dashboard</h1>
+
+<!-- Add Product -->
+<div class="box">
+
+<h2>Add Product</h2>
+
+<input id="pname" placeholder="Product Name">
+<input id="pprice" placeholder="Price">
+<input id="pimg" placeholder="Image URL">
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+</div>
+
+<!-- Products List -->
+<div class="box">
+
+<h2>Products</h2>
+<div id="productsList"></div>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>
+

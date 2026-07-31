@@ -1,0 +1,131 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:#fff;
+padding:30px;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+text-align:center;
+color:#c89b63;
+margin-bottom:40px;
+}
+
+/* =========================
+   BOXES
+========================= */
+
+.box{
+background:#181818;
+padding:20px;
+margin:20px auto;
+max-width:600px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+outline:none;
+background:#222;
+color:#fff;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#c89b63;
+color:#fff;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* =========================
+   PRODUCTS LIST
+========================= */
+
+#productsList{
+margin-top:20px;
+}
+
+#productsList div{
+background:#222;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+display:flex;
+gap:15px;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+#productsList img{
+border-radius:10px;
+}
+
+#productsList h3{
+color:#c89b63;
+}
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+#productsList button{
+background:red;
+padding:8px 12px;
+font-size:12px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:600px){
+
+body{
+padding:15px;
+}
+
+.box{
+padding:15px;
+}
+
+#productsList div{
+flex-direction:column;
+text-align:center;
+}
+
+}

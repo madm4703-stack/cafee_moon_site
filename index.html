@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moon Café</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+    <div class="coffee"></div>
+</div>
+
+<!-- Cart Sidebar -->
+
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>Your Cart</h2>
+
+        <span id="closeCart">
+            <i class="fas fa-times"></i>
+        </span>
+
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+
+        <h3>
+            Total:
+            $<span id="cartTotal">0</span>
+        </h3>
+
+        <button class="checkout-btn">
+            Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+        Moon Café
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#menu">Menu</a></li>
+
+        <li><a href="#gallery">Gallery</a></li>
+
+        <li><a href="#reviews">Reviews</a></li>
+
+        <li><a href="#reservation">Reservation</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+    <div class="nav-icons">
+
+        <button id="themeBtn">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <div id="cartIcon">
+
+            <i class="fas fa-shopping-cart"></i>
+
+            <span id="cartCount">
+                0
+            </span>
+
+        </div>
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Fresh Coffee Every Morning
+        </h1>
+
+        <p>
+
+            Experience the perfect blend
+            of flavor, comfort and atmosphere.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="btn">
+                View Menu
+            </a>
+
+            <a href="#reservation" class="btn btn2">
+                Book Table
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Stats -->
+
+<section class="stats">
+
+    <div>
+
+        <h2>5000+</h2>
+
+        <p>Customers</p>
+
+    </div>
+
+    <div>
+
+        <h2>120+</h2>
+
+        <p>Menu Items</p>
+
+    </div>
+
+    <div>
+
+        <h2>10+</h2>
+
+        <p>Years Experience</p>
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+    <div class="about-img">
+
+        <img src="images/about.jpg" alt="">
+
+    </div>
+
+    <div class="about-text">
+
+        <h2>
+            About Us
+        </h2>
+
+        <p>
+
+            Welcome to Moon Café.
+            We serve premium coffee,
+            fresh pastries, and unforgettable
+            moments in a cozy atmosphere.
+
+        </p>
+
+        <a href="#" class="btn">
+            Read More
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Search Menu -->
+
+<section id="menu">
+
+    <h2 class="section-title">
+        Our Menu
+    </h2>
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search menu item...">
+
+    <div class="menu-container">
+<!-- Menu Items -->
+
+<div class="card">
+
+    <img src="images/coffee1.jpg" alt="">
+
+    <h3>Espresso</h3>
+
+    <p>
+        Strong Italian Coffee
+    </p>
+
+    <span>$3</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Espresso"
+    data-price="3">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+<div class="card">
+
+    <img src="images/coffee2.jpg" alt="">
+
+    <h3>Latte</h3>
+
+    <p>
+        Smooth Milk Coffee
+    </p>
+
+    <span>$4</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Latte"
+    data-price="4">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+<div class="card">
+
+    <img src="images/cappuccino.jpg" alt="">
+
+    <h3>Cappuccino</h3>
+
+    <p>
+        Rich Foam Coffee
+    </p>
+
+    <span>$4.5</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Cappuccino"
+    data-price="4.5">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+<div class="card">
+
+    <img src="images/cake.jpg" alt="">
+
+    <h3>Chocolate Cake</h3>
+
+    <p>
+        Fresh Chocolate Cake
+    </p>
+
+    <span>$5</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Chocolate Cake"
+    data-price="5">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+<div class="card">
+
+    <img src="images/cheesecake.jpg" alt="">
+
+    <h3>Cheesecake</h3>
+
+    <p>
+        Creamy Cheesecake
+    </p>
+
+    <span>$6</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Cheesecake"
+    data-price="6">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+<div class="card">
+
+    <img src="images/croissant.jpg" alt="">
+
+    <h3>Croissant</h3>
+
+    <p>
+        French Butter Croissant
+    </p>
+
+    <span>$3</span>
+
+    <button
+    class="btn add-cart"
+    data-name="Croissant"
+    data-price="3">
+
+    Add To Cart
+
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section
+class="gallery"
+id="gallery">
+
+<h2 class="section-title">
+Gallery
+</h2>
+
+<div class="gallery-container">
+
+<img src="images/gallery1.jpg" alt="">
+<img src="images/gallery2.jpg" alt="">
+<img src="images/gallery3.jpg" alt="">
+<img src="images/gallery4.jpg" alt="">
+<img src="images/gallery5.jpg" alt="">
+<img src="images/gallery6.jpg" alt="">
+
+</div>
+
+</section>
+
+<!-- Reviews -->
+
+<section
+class="reviews"
+id="reviews">
+
+<h2 class="section-title">
+Customer Reviews
+</h2>
+
+<div class="review-container">
+
+<div class="review-card">
+
+<h3>Ahmed</h3>
+
+<p>
+★★★★★
+<br><br>
+The best coffee in town.
+</p>
+
+</div>
+
+<div class="review-card">
+
+<h3>Sarah</h3>
+
+<p>
+★★★★★
+<br><br>
+Amazing atmosphere.
+</p>
+
+</div>
+
+<div class="review-card">
+
+<h3>Mohamed</h3>
+
+<p>
+★★★★★
+<br><br>
+Fantastic desserts.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Reservation -->
+
+<section
+class="reservation"
+id="reservation">
+
+<h2 class="section-title">
+Book A Table
+</h2>
+
+<form id="reservationForm">
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<input
+type="date"
+required>
+
+<input
+type="time"
+required>
+
+<input
+type="number"
+placeholder="Guests"
+required>
+
+<button
+type="submit"
+class="btn">
+
+Book Now
+
+</button>
+
+</form>
+
+</section>
+
+<!-- Contact -->
+
+<section
+class="contact"
+id="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact-container">
+
+<div>
+
+<i class="fas fa-phone"></i>
+
+<p>
++20 100 000 0000
+</p>
+
+</div>
+
+<div>
+
+<i class="fas fa-envelope"></i>
+
+<p>
+mooncafe@gmail.com
+</p>
+
+</div>
+
+<div>
+
+<i class="fas fa-location-dot"></i>
+
+<p>
+Alexandria, Egypt
+</p>
+
+</div>
+
+</div>
+
+<!-- Google Map -->
+
+<div class="map-container">
+
+<iframe
+src="https://maps.google.com/maps?q=alexandria&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="400"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+
+<!-- Newsletter -->
+
+<section class="newsletter">
+
+<h2>
+Subscribe To Our Newsletter
+</h2>
+
+<p>
+
+Get updates about offers,
+new drinks and events.
+
+</p>
+
+<div class="newsletter-form">
+
+<input
+type="email"
+placeholder="Enter Your Email">
+
+<button class="btn">
+
+Subscribe
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Checkout Modal -->
+
+<div
+class="checkout-modal"
+id="checkoutModal">
+
+<div class="checkout-content">
+
+<span id="closeCheckout">
+&times;
+</span>
+
+<h2>
+Checkout
+</h2>
+
+<form id="checkoutForm">
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="text"
+placeholder="Address"
+required>
+
+<input
+type="tel"
+placeholder="Phone Number"
+required>
+
+<button
+type="submit"
+class="btn">
+
+Place Order
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-content">
+
+<div>
+
+<h3>
+Moon Café
+</h3>
+
+<p>
+
+Fresh Coffee.
+Fresh Moments.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+Quick Links
+</h3>
+
+<ul>
+
+<li>
+<a href="#home">
+Home
+</a>
+</li>
+
+<li>
+<a href="#menu">
+Menu
+</a>
+</li>
+
+<li>
+<a href="#gallery">
+Gallery
+</a>
+</li>
+
+<li>
+<a href="#contact">
+Contact
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>
+Follow Us
+</h3>
+
+<div class="socials">
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-twitter"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-tiktok"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<p class="copyright">
+
+© 2026 Moon Café
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
